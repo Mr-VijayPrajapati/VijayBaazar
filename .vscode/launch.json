@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-VijayBaazarApplication<vijaybaazar>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.prajapati.vijaybaazar.VijayBaazarApplication",
+            "projectName": "vijaybaazar",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
